@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Knowledge Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=80");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:60px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 25px;
+    background:#00a8ff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+nav{
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:100;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#0f172a;
+    margin-bottom:25px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0077ff;
+    margin-bottom:10px;
+}
+
+.timeline{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.timeline li{
+    margin:12px 0;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Computer Knowledge Hub</h1>
+    <p>Everything You Need To Know About Computers</p>
+    <a href="#about" class="btn">Explore Now</a>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#history">History</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#software">Software</a>
+    <a href="#memory">Memory</a>
+    <a href="#programming">Programming</a>
+    <a href="#security">Security</a>
+    <a href="#future">Future</a>
+</nav>
+
+<section id="about">
+    <h2>What is a Computer?</h2>
+    <p>
+        A computer is an electronic device that accepts data, processes it,
+        stores it and produces meaningful information. Computers are widely
+        used in education, healthcare, banking, business, communication and
+        entertainment.
+    </p>
+</section>
+
+<section id="history">
+    <h2>History of Computers</h2>
+
+    <div class="timeline">
+        <ul>
+            <li><strong>First Generation (1940-1956):</strong> Vacuum Tubes</li>
+            <li><strong>Second Generation (1956-1963):</strong> Transistors</li>
+            <li><strong>Third Generation (1964-1971):</strong> Integrated Circuits</li>
+            <li><strong>Fourth Generation (1971-Present):</strong> Microprocessors</li>
+            <li><strong>Fifth Generation:</strong> Artificial Intelligence & Robotics</li>
+        </ul>
+    </div>
+</section>
+
+<section id="hardware">
+    <h2>Computer Hardware</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>CPU</h3>
+            <p>The brain of the computer that executes instructions.</p>
+        </div>
+
+        <div class="card">
+            <h3>RAM</h3>
+            <p>Temporary memory used while applications are running.</p>
+        </div>
+
+        <div class="card">
+            <h3>SSD/HDD</h3>
+            <p>Permanent storage devices for files and programs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Motherboard</h3>
+            <p>Main circuit board connecting all hardware components.</p>
+        </div>
+    </div>
+</section>
+
+<section id="software">
+    <h2>Computer Software</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Operating System</h3>
+            <p>Controls and manages computer hardware and software.</p>
+        </div>
+
+        <div class="card">
+            <h3>Application Software</h3>
+            <p>Programs such as Word, Excel and Web Browsers.</p>
+        </div>
+
+        <div class="card">
+            <h3>Utility Software</h3>
+            <p>Helps maintain and optimize computer performance.</p>
+        </div>
+    </div>
+</section>
+
+<section id="memory">
+    <h2>Memory Types</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>RAM</h3>
+            <p>Volatile memory used for temporary storage.</p>
+        </div>
+
+        <div class="card">
+            <h3>ROM</h3>
+            <p>Permanent memory storing startup instructions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Secondary Storage</h3>
+            <p>Hard Disk, SSD, Pen Drive and Memory Cards.</p>
+        </div>
+    </div>
+</section>
+
+<section id="programming">
+    <h2>Programming Languages</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Python</h3>
+            <p>Popular for AI, Data Science and Web Development.</p>
+        </div>
+
+        <div class="card">
+            <h3>Java</h3>
+            <p>Widely used in enterprise and Android applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>C & C++</h3>
+            <p>Powerful languages for system and software development.</p>
+        </div>
+    </div>
+</section>
+
+<section id="security">
+    <h2>Cyber Security</h2>
+
+    <p>
+        Cyber Security protects systems and data from cyber threats such as
+        viruses, malware, ransomware and phishing attacks.
+    </p>
+
+    <br>
+
+    <ul>
+        <li>Use Strong Passwords</li>
+        <li>Install Antivirus Software</li>
+        <li>Enable Two-Factor Authentication</li>
+        <li>Keep Software Updated</li>
+    </ul>
+</section>
+
+<section id="future">
+    <h2>Future Technologies</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Machines capable of learning and decision making.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud Computing</h3>
+            <p>Access data and services through the internet.</p>
+        </div>
+
+        <div class="card">
+            <h3>Quantum Computing</h3>
+            <p>Extremely fast computing using quantum mechanics.</p>
+        </div>
+
+        <div class="card">
+            <h3>Robotics</h3>
+            <p>Intelligent machines performing automated tasks.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Computer Knowledge Hub | Educational Website Project</p>
+</footer>
+
+</body>
+</html>
